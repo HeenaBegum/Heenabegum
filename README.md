@@ -1,28 +1,21 @@
 ## Hi there 👋
 ## Heena
-<p><em>Data Analyst
+<p><em>AI Safety · Governance · Security · Research
 
 
 #### 👩‍💻 About Me:
 
-I’m a Data Analyst with a strong foundation in analytics, data governance, and business intelligence, paired with a growing focus on AI strategy and machine learning. I currently work at ICBC, and my previous roles include:
-
-- Data Governance & Analytics at the New York Power Authority
-
-- Marketing Analyst at CVS Health, focusing on campaign performance and customer segmentation
-
-- Teaching Assistant for Clark University’s Data Analytics program
+Data and technology professional with a background in financial services, data governance, and analytics. Currently pursuing doctoral research in Artificial Intelligence, exploring the behavior, safety, and reliability of intelligent systems.
 
 🔍 Interests & Focus Areas
 In addition to my work in analytics, I’m passionate about the intersection of AI and business strategy. I'm actively developing skills to become an AI Business Analyst, focusing on:
 
-- AI Basics & Strategy
-
-- Machine Learning Foundations
-
-- AI Ethics & Interpretability
-
-- AI-Powered Dashboards & Insights
+- AI Safety and Alignment
+- AI Governance and Security
+- Emergent Behavior in AI Systems
+- Multi-Agent LLM Systems
+- AI Evaluation and Reliability
+- Responsible AI
 
 #### Links:
 
