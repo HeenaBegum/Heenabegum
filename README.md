@@ -17,6 +17,12 @@ In addition to my work in analytics, I’m passionate about the intersection of 
 - AI Evaluation and Reliability
 - Responsible AI
 
+#### 👩‍💻 Current Research:
+
+Evaluating Error Propagation in Multi-Agent LLM Systems Under Controlled Information Errors.
+
+Status: Research in progress
+
 #### Links:
 
 - <a href="https://github.com/HeenaBegum/Python-Projects">Python Projects </a>
